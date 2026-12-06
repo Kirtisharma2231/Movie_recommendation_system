@@ -5,6 +5,10 @@ A content-based movie recommendation system developed using Python and Machine L
 ## Project Overview
 This project recommends movies based on their similarity to a selected movie using movie metadata.
 
+## Live Demo
+🚀 Try the Movie Recommendation System:
+   https://movie-match-79--4omkacwo.preview.emergentagent.com/?utm_source=share 
+
 ## Technologies Used
 - Python
 - Pandas
